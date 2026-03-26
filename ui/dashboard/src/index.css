@@ -1,0 +1,11 @@
+/* Purpose: Tailwind layers and minor utility tweaks for dashboard readability. */
+/* Backend integration: Visual-only stylesheet, no backend coupling. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+  }
+}
